@@ -11,7 +11,7 @@ David Sirkin*, Nik Martelaro*, Wendy Ju**
 This repo containts the source materials for the Make This! - Introduction to Electronics Prototyping with Arduino at CHI '19 in Glasgow.
 
 ## Course Guide:
-https://github.com/CDR-IxD/makeThis-CHI16/blob/master/Make%20This!.pdf
+https://github.com/CDR-IxD/makeThis-CHI/blob/master/Make%20This!.pdf
 
 ## Instructions:
 1. Build robot circuit with Arduino, servo, LEDs, potentiometer, and FSR
